@@ -1,0 +1,13 @@
+{
+  "thickness_mm": 1.6,
+  "copper_oz": 1.0,
+  "layer_count": 2,
+  "solder_alloy": "SAC305 (lead-free)",
+  "board_number": "BTB001",
+  "length_mm": 130.0,
+  "width_mm": 177.5,
+  "material": "FR-4",
+  "finish": "ENIG",
+  "tg_c": null,
+  "notes": "Blue soldermask"
+}
